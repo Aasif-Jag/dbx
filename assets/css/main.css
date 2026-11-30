@@ -361,6 +361,14 @@ svg { display: block; }
   margin-bottom: 2.5rem;
   max-width: 500px;
 }
+.hero__sub--tagline {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  font-size: clamp(0.78rem, 1.5vw, 1.05rem);
+  margin-bottom: 2.5rem;
+}
 
 .hero__cta {
   display: flex;

@@ -24,4 +24,15 @@ document.addEventListener('DOMContentLoaded', () => {
       burger.setAttribute('aria-expanded', 'false');
     });
   });
+
+  /* ─── FAQ ACCORDION ─────────────────────────────────────── */
+  document.querySelectorAll('.faq-item__q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const answer   = btn.nextElementSibling;
+      const isOpen   = btn.getAttribute('aria-expanded') === 'true';
+
+      btn.setAttribute('aria-expanded', !isOpen);
+      answer.classList.toggle('is-open', !isOpen);
+    });
+  });
 });
