@@ -292,13 +292,97 @@
   line-height: 1.8;
 }
 
-/* ─── THE THREE DIMENSIONS ────────────────────────────────── */
+/* ─── MS FLOW ILLUSTRATION ─────────────────────────────────── */
+
+.ms-flow {
+  width: 100%;
+  max-width: 400px;
+  background: var(--card);
+  border: 1px solid var(--border-hi);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(80,140,255,0.08);
+}
+
+.ms-flow__header {
+  background: #0e1422;
+  border-bottom: 1px solid var(--border);
+  padding: 1.2rem 1.8rem;
+}
+
+.ms-flow__label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--bronze-md);
+}
+
+.ms-flow__body {
+  padding: 1.6rem 1.8rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.ms-flow__step {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.9rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ms-flow__step--active {
+  border-color: var(--bronze-bd);
+  background: var(--bronze-bg);
+}
+
+.ms-flow__step-name {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--white);
+}
+
+.ms-flow__step--active .ms-flow__step-name {
+  color: var(--bronze-lt);
+}
+
+.ms-flow__step-desc {
+  font-size: 0.78rem;
+  color: var(--text-sub);
+  line-height: 1.4;
+}
+
+.ms-flow__arrow {
+  text-align: center;
+  color: var(--bronze-md);
+  font-size: 0.95rem;
+  padding: 0.25rem 0;
+  line-height: 1;
+}
+
+.ms-flow__footer {
+  background: #0e1422;
+  border-top: 1px solid var(--border);
+  padding: 0.9rem 1.8rem;
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  line-height: 1.6;
+}
+
+/* ─── THE FOUR STEPS ──────────────────────────────────────── */
 
 .ms-dimensions { padding: 8rem 0; }
 
 .dimensions__grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.5rem;
   margin-top: 3.5rem;
 }
@@ -710,15 +794,15 @@
   .ms-method__head   { flex-direction: column; align-items: flex-start; }
   .ms-levels__head   { flex-direction: column; align-items: flex-start; }
   .ms-connect__chain { grid-template-columns: repeat(2, 1fr); }
+  .dimensions__grid  { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 900px) {
   .page-hero__inner   { grid-template-columns: 1fr; }
   .page-hero__visual  { margin-top: 2rem; }
-  .ms-card            { max-width: 100%; }
+  .ms-flow            { max-width: 100%; }
   .intro-strip__inner { grid-template-columns: 1fr; }
   .intro-strip__divider { display: none; }
-  .dimensions__grid   { grid-template-columns: 1fr; }
   .ms-levels__track   { grid-template-columns: repeat(3, 1fr); }
 }
 
@@ -726,6 +810,7 @@
   .ms-method__grid   { grid-template-columns: 1fr; }
   .ms-levels__track  { grid-template-columns: 1fr 1fr; }
   .ms-connect__chain { grid-template-columns: 1fr; }
+  .dimensions__grid  { grid-template-columns: 1fr; }
   .page-hero { padding: 56px 0; }
   .ms-dimensions, .ms-method, .ms-levels, .ms-connect, .closing { padding: 5rem 0; }
   .ms-quote { padding: 4rem 0; }
