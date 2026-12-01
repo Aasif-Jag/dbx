@@ -322,6 +322,7 @@
   padding: 1.6rem 1.8rem;
   display: flex;
   flex-direction: column;
+  gap: 0.4rem;
 }
 
 .ms-flow__step {
