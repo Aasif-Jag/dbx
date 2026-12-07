@@ -17,11 +17,20 @@ document.addEventListener('DOMContentLoaded', () => {
     burger.setAttribute('aria-expanded', isOpen);
   });
 
-  document.querySelectorAll('.nav__mobile-links a').forEach(link => {
+  document.querySelectorAll('.nav__mobile-links a, .nav__mobile-sub a').forEach(link => {
     link.addEventListener('click', () => {
       nav.classList.remove('nav--open');
       burger.classList.remove('is-open');
       burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  /* ─── MOBILE NAV DROPDOWN TOGGLE ───────────────────────── */
+  document.querySelectorAll('.nav__mobile-dropdown-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const sub    = btn.nextElementSibling;
+      const isOpen = btn.classList.toggle('is-open');
+      sub.classList.toggle('is-open', isOpen);
     });
   });
 

@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>DBX London — Football Development System</title>
   <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/soccer3.css" />
 </head>
 <body>
 
@@ -16,9 +17,15 @@
       </a>
       <ul class="nav__links">
         <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="pages/root-dna.html">Root DNA</a></li>
-        <li><a href="pages/xp-centre.html">XP Centre</a></li>
-        <li><a href="pages/mental-speed.html">Mental Speed</a></li>
+        <li class="nav__dropdown">
+          <button class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul class="nav__dropdown-menu">
+            <li><a href="pages/xp-centre.html">XP Centre</a></li>
+            <li><a href="pages/root-dna.html">Root DNA</a></li>
+            <li><a href="pages/mental-speed.html">Mental Speed</a></li>
+          </ul>
+        </li>
+        <li><a href="pages/soccer3.html">Soccer3</a></li>
         <li><a href="pages/xp-games.html">XP Games</a></li>
         <li><a href="pages/membership.html">Membership</a></li>
       </ul>
@@ -32,9 +39,15 @@
     <div class="nav__mobile">
       <ul class="nav__mobile-links">
         <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="pages/root-dna.html">Root DNA</a></li>
-        <li><a href="pages/xp-centre.html">XP Centre</a></li>
-        <li><a href="pages/mental-speed.html">Mental Speed</a></li>
+        <li class="nav__mobile-dropdown">
+          <button class="nav__mobile-dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul class="nav__mobile-sub">
+            <li><a href="pages/xp-centre.html">XP Centre</a></li>
+            <li><a href="pages/root-dna.html">Root DNA</a></li>
+            <li><a href="pages/mental-speed.html">Mental Speed</a></li>
+          </ul>
+        </li>
+        <li><a href="pages/soccer3.html">Soccer3</a></li>
         <li><a href="pages/xp-games.html">XP Games</a></li>
         <li><a href="pages/membership.html">Membership</a></li>
       </ul>
@@ -162,6 +175,82 @@
         </div>
 
       </div>
+    </div>
+  </section>
+
+  <!-- SOCCER3 -->
+  <section class="s3-home" id="soccer3">
+    <div class="container">
+
+      <div class="s3-home__head">
+        <div>
+          <span class="label">Independent Competitive Learning · Weekly</span>
+          <h2 class="heading">
+            Let The Game<br />
+            <span class="bronze-text">Reveal The Player.</span>
+          </h2>
+        </div>
+        <div class="s3-home__intro">
+          <p class="page-hero__code">"Three players. Real decisions. No in-game coaching."</p>
+          <p class="body-text">Soccer3 is DBX London's dedicated 3v3 competitive learning environment. Players experience independent decision-making, communication, creativity, adaptability and responses to competitive pressure — without tactical instruction during active play.</p>
+          <a href="pages/soccer3.html" class="btn btn--bronze btn--lg" style="margin-top:1.5rem">Explore Soccer3™</a>
+        </div>
+      </div>
+
+      <div class="s3-home__strip">
+        <div class="s3-home__stat">
+          <span class="s3-home__stat-val">3v3</span>
+          <span class="s3-home__stat-label">Format — No Goalkeepers</span>
+        </div>
+        <div class="s3-home__stat-div"></div>
+        <div class="s3-home__stat">
+          <span class="s3-home__stat-val">Weekly</span>
+          <span class="s3-home__stat-label">Regular Competitive Session</span>
+        </div>
+        <div class="s3-home__stat-div"></div>
+        <div class="s3-home__stat">
+          <span class="s3-home__stat-val">4</span>
+          <span class="s3-home__stat-label">Phase Process Every Session</span>
+        </div>
+        <div class="s3-home__stat-div"></div>
+        <div class="s3-home__stat">
+          <span class="s3-home__stat-val">0</span>
+          <span class="s3-home__stat-label">In-Game Coaching</span>
+        </div>
+      </div>
+
+      <div class="s3-session__phases">
+
+        <div class="s3-phase">
+          <div class="s3-phase__bar"></div>
+          <p class="s3-phase__num">Phase 01</p>
+          <h4 class="s3-phase__name">Enter</h4>
+          <p class="s3-phase__desc">The session environment is established. Format, divisional structure and behavioural standards confirmed. Players ready to compete independently.</p>
+        </div>
+
+        <div class="s3-phase">
+          <div class="s3-phase__bar"></div>
+          <p class="s3-phase__num">Phase 02</p>
+          <h4 class="s3-phase__name">Compete</h4>
+          <p class="s3-phase__desc">Structured 3v3 games in rotation — no goalkeepers, rotating team combinations, divisional competition. No tactical instructions from coaches during active play.</p>
+        </div>
+
+        <div class="s3-phase">
+          <div class="s3-phase__bar"></div>
+          <p class="s3-phase__num">Phase 03</p>
+          <h4 class="s3-phase__name">Observe</h4>
+          <p class="s3-phase__desc">Relevant developmental observations noted across the session. Not every competition action constitutes a formal assessment — observation is selective and contextual.</p>
+        </div>
+
+        <div class="s3-phase">
+          <div class="s3-phase__bar"></div>
+          <p class="s3-phase__num">Phase 04</p>
+          <h4 class="s3-phase__name">Reflect</h4>
+          <p class="s3-phase__desc">The session is reviewed with players. Where appropriate, developmental notes may inform future development and XP Passport evidence — separate from competition results.</p>
+        </div>
+
+      </div>
+
     </div>
   </section>
 
