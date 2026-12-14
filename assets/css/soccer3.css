@@ -127,39 +127,6 @@
   color: var(--text-dim);
 }
 
-.s3-card__badge {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-size: 0.6rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  padding: 0.25em 0.8em;
-  border-radius: 3px;
-}
-
-.s3-card__badge--live {
-  color: #4ade80;
-  background: rgba(74,222,128,0.08);
-  border: 1px solid rgba(74,222,128,0.22);
-}
-
-.s3-card__live-dot {
-  display: block;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #4ade80;
-  box-shadow: 0 0 6px #4ade80;
-  flex-shrink: 0;
-  animation: livePulse 1.4s ease infinite;
-}
-
-@keyframes livePulse {
-  0%, 100% { opacity: 1; }
-  50%       { opacity: 0.3; }
-}
 
 .s3-card__body { padding: 1.8rem; }
 
@@ -217,34 +184,33 @@
   margin-bottom: 1rem;
 }
 
-.s3-card__metric { margin-bottom: 1rem; }
-.s3-card__metric:last-child { margin-bottom: 0; }
+.s3-card__obs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
 
-.s3-card__metric-name {
+.s3-card__obs-item {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.s3-card__obs-dot {
   display: block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--bronze-lt), var(--bronze));
+  flex-shrink: 0;
+}
+
+.s3-card__obs-name {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: var(--text);
-  margin-bottom: 0.4rem;
-}
-
-.s3-card__track {
-  height: 4px;
-  background: var(--border);
-  border-radius: 2px;
-  overflow: hidden;
-}
-
-.s3-card__fill {
-  height: 100%;
-  border-radius: 2px;
-  background: linear-gradient(90deg, var(--bronze-md), var(--bronze-lt));
-}
-
-.s3-card__fill--hi {
-  background: linear-gradient(90deg, var(--silver-dk), var(--silver-lt));
 }
 
 .s3-card__footer {
@@ -254,6 +220,35 @@
   font-size: 0.65rem;
   color: var(--text-dim);
   letter-spacing: 0.08em;
+}
+
+/* ─── COMPETITION BUILDS CHARACTER ───────────────────────── */
+
+.s3-cbc {
+  padding: 3.5rem 0;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(251,212,104,0.03) 0%, transparent 100%);
+}
+
+.s3-cbc__statement {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--bronze-lt), var(--bronze));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0 0 0.75rem;
+}
+
+.s3-cbc__sub {
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  margin: 0;
 }
 
 /* ─── INTRO STRIP ─────────────────────────────────────────── */
