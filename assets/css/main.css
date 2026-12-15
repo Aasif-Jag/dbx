@@ -55,7 +55,7 @@ body {
 }
 
 a   { color: inherit; text-decoration: none; }
-img { display: block; max-width: 100%; }
+img { display: block; max-width: 100%; clip-path:circle()}
 svg { display: block; }
 
 .container {
@@ -696,7 +696,7 @@ svg { display: block; }
 
 .stages {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 1px;
   background: var(--border);
   border: 1px solid var(--border);
@@ -787,7 +787,6 @@ svg { display: block; }
 .panther__img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
   border-radius: 50%;
   filter: drop-shadow(0 0 40px rgba(251,212,104,0.25));
 }
