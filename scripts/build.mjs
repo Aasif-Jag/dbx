@@ -62,7 +62,7 @@ if (hasApprovedShield) await cp(shield, 'dist/' + shield);
 for (const file of [
   ...['main', ...pages.slice(1)].map(name => 'css/' + name + '.css'),
   'js/main.js', 'js/enquiry.js',
-  ...['logo.png', 'hero-bg.png', 'soccer3-football.webp', 'root-dna-symbol.png',
+  ...['logo.png', 'hero-bg.png', 'photo-1.png', 'soccer3-football.webp', 'root-dna-symbol.png',
       'DBX_Legacy_Series_001_Anticipation.png'].map(name => 'images/' + name)
 ]) {
   await cp('assets/' + file, 'dist/assets/' + file);
