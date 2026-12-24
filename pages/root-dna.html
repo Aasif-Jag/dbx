@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Root DNA — DBX London</title>
+  <title>Root DNA | DBX London</title>
+  <meta name="description" content="The Three Laws of ROOT and Collective Code set shared standards for the DBX community." />
+  <link rel="canonical" href="https://dbxlondon.com/pages/root-dna.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Root DNA | DBX London" />
+  <meta property="og:description" content="The Three Laws of ROOT and Collective Code set shared standards for the DBX community." />
+  <meta property="og:url" content="https://dbxlondon.com/pages/root-dna.html" />
+  <!-- Approved brand icons -->
   <!-- Global design system -->
   <link rel="stylesheet" href="../assets/css/main.css" />
   <!-- Page-specific styles -->
@@ -18,10 +25,10 @@
         <img src="../assets/images/logo.png" alt="DBX London" />
       </a>
       <ul class="nav__links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__dropdown has-active">
-          <button class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__dropdown-menu">
+          <button aria-controls="programme-menu" aria-expanded="false" class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="programme-menu" class="nav__dropdown-menu">
             <li><a href="xp-centre.html">XP Centre</a></li>
             <li><a href="root-dna.html" class="active">Root DNA</a></li>
             <li><a href="mental-speed.html">Mental Speed</a></li>
@@ -33,16 +40,16 @@
       <div class="nav__cta">
         <a href="membership.html#enquire" class="btn btn--bronze btn--sm">Begin Your DBX Experience™</a>
       </div>
-      <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+      <button type="button" aria-controls="mobile-menu" class="nav__burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
-    <div class="nav__mobile">
+    <div class="nav__mobile" id="mobile-menu">
       <ul class="nav__mobile-links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__mobile-dropdown">
-          <button class="nav__mobile-dropdown-btn has-active" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__mobile-sub">
+          <button aria-controls="mobile-programmes" aria-expanded="false" class="nav__mobile-dropdown-btn has-active" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="mobile-programmes" class="nav__mobile-sub">
             <li><a href="xp-centre.html">XP Centre</a></li>
             <li><a href="root-dna.html" class="active">Root DNA</a></li>
             <li><a href="mental-speed.html">Mental Speed</a></li>
@@ -154,25 +161,17 @@
     </div>
   </section>
 
-  <!-- SYMBOLIC COMPONENTS -->
-  <section class="components">
-    <div class="container">
-      <span class="label">The Collective Code</span>
-      <h2 class="heading">One Standard. Everyone.</h2>
-      <p class="body-text">ROOT DNA sets the shared standards and values that define how everyone inside DBX — players, parents, coaches and partners — conducts themselves.</p>
-
-      <div class="components__grid">
-
-        <div class="component-card">
-          <p class="component-card__label">The Foundation</p>
-          <h3 class="component-card__name">Collective Code</h3>
-          <div class="component-card__divider"></div>
-          <p class="component-card__body">
-            The shared standards and values that define how everyone inside DBX conducts themselves. The code applies to all within the DBX community — players, parents, coaches and partners alike.
-          </p>
-          <span class="component-card__bg-text">CC</span>
-        </div>
-
+  <section class="collective-code" id="collective-code" aria-labelledby="collective-title">
+    <div class="container collective-code__inner">
+      <header>
+        <span class="label">The Collective Code</span>
+        <h2 class="heading" id="collective-title">One Standard.<br />Everyone.</h2>
+        <p class="collective-code__intro">ROOT DNA sets the shared standards and values that define how everyone inside DBX — players, parents, coaches and partners — conducts themselves.</p>
+      </header>
+      <div class="collective-code__statement">
+        <span class="label">THE FOUNDATION</span>
+        <h3>COLLECTIVE CODE</h3>
+        <p>The shared standards and values that define how everyone inside DBX conducts themselves. The code applies to all within the DBX community — players, parents, coaches and partners alike.</p>
       </div>
     </div>
   </section>
@@ -265,12 +264,13 @@
           <h5>Members</h5>
           <ul>
             <li><a href="membership.html">Membership</a></li>
-            <li><a href="#">The Pathway</a></li>
-            <li><a href="#">The Panther</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="../index.html#pathway">The Pathway</a></li>
+            <li><a href="../index.html#panther">The Panther</a></li>
+            <li><a href="../pages/membership.html#contact">Contact</a></li>
           </ul>
         </div>
       </div>
+      <!-- Approved policy links -->
       <div class="footer__bottom">
         <span>© 2026 Do Better Excel Ltd. trading as DBX London. All rights reserved.</span>
         <span>Company No. 10909612 · Registered in England &amp; Wales · 963 Fulham Road, London, SW6 5JJ</span>

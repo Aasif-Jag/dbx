@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Membership — DBX London</title>
+  <title>Membership | DBX London</title>
+  <meta name="description" content="Explore the three DBX London monthly memberships and enquire about a complimentary taster." />
+  <link rel="canonical" href="https://dbxlondon.com/pages/membership.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Membership | DBX London" />
+  <meta property="og:description" content="Explore the three DBX London monthly memberships and enquire about a complimentary taster." />
+  <meta property="og:url" content="https://dbxlondon.com/pages/membership.html" />
+  <!-- Approved brand icons -->
   <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="stylesheet" href="../assets/css/membership.css" />
 </head>
@@ -16,10 +23,10 @@
         <img src="../assets/images/logo.png" alt="DBX London" />
       </a>
       <ul class="nav__links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__dropdown">
-          <button class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__dropdown-menu">
+          <button aria-controls="programme-menu" aria-expanded="false" class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="programme-menu" class="nav__dropdown-menu">
             <li><a href="xp-centre.html">XP Centre</a></li>
             <li><a href="root-dna.html">Root DNA</a></li>
             <li><a href="mental-speed.html">Mental Speed</a></li>
@@ -31,16 +38,16 @@
       <div class="nav__cta">
         <a href="#enquire" class="btn btn--bronze btn--sm">Begin Your DBX Experience™</a>
       </div>
-      <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+      <button type="button" aria-controls="mobile-menu" class="nav__burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
-    <div class="nav__mobile">
+    <div class="nav__mobile" id="mobile-menu">
       <ul class="nav__mobile-links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__mobile-dropdown">
-          <button class="nav__mobile-dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__mobile-sub">
+          <button aria-controls="mobile-programmes" aria-expanded="false" class="nav__mobile-dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="mobile-programmes" class="nav__mobile-sub">
             <li><a href="xp-centre.html">XP Centre</a></li>
             <li><a href="root-dna.html">Root DNA</a></li>
             <li><a href="mental-speed.html">Mental Speed</a></li>
@@ -130,7 +137,7 @@
           <div class="mem-step__dot">08</div>
           <div class="mem-step__line mem-step__line--last"></div>
           <h4 class="mem-step__name">Joining</h4>
-          <p class="mem-step__desc">Membership begins on agreed terms. Payment confirms a membership relationship — not a purchase of progression, selection or any specific outcome.</p>
+          <p class="mem-step__desc">DBX sends a private payment invitation after the formal membership invitation. Membership begins on agreed terms. Payment confirms a membership relationship — not a purchase of progression, selection or any specific outcome.</p>
         </div>
 
       </div>
@@ -143,8 +150,9 @@
 
       <div class="mem-routes__header">
         <span class="label">Membership Routes</span>
-        <h2 class="mem-routes__heading">Choose Your Route.</h2>
-        <p class="mem-routes__sub">Three flexible monthly memberships. DBX will confirm the most appropriate route following your enquiry and the complimentary taster.</p>
+        <h2 class="mem-routes__heading">Find Your Development Route.</h2>
+        <p class="mem-routes__fee"><strong>Memberships from £70 per month</strong></p>
+        <p class="mem-routes__sub">DBX will work with your family to identify the most appropriate membership route for your player. Full membership details and applicable fees will be discussed following your complimentary taster session.</p>
       </div>
 
       <div class="mem-cards">
@@ -155,33 +163,30 @@
             <span class="mem-card__route-num">Route 01</span>
             <h3 class="mem-card__name">DBX XP<br />Experience™</h3>
             <p class="mem-card__type">XP Centre — Structured Development</p>
-            <p class="mem-card__price">£70<span class="mem-card__price-period">/month</span></p>
-            <p class="mem-card__billing">Flexible Monthly</p>
           </div>
           <div class="mem-card__body">
             <ul class="mem-card__list">
               <li>1× XP Centre session per week</li>
               <li>Full four-domain development programme</li>
               <li>Structured term block access</li>
-              <li>Development review each term</li>
+              <li>Term-based training and reflection</li>
               <li>XP Passport development record</li>
             </ul>
           </div>
           <div class="mem-card__foot">
-            <a href="https://buy.stripe.com/00wfZi7zBgMVfY429k1sQ1K" target="_blank" rel="noopener" class="btn btn--ghost btn--lg mem-card__cta">Join Now — £70/month</a>
+            <a href="#enquire" data-route="xp_experience" class="btn btn--ghost btn--lg mem-card__cta">Enquire about XP</a>
           </div>
         </div>
 
         <!-- Route 03 — Recommended (centre position) -->
         <div class="mem-card mem-card--featured">
-          <span class="mem-card__rec">Recommended</span>
           <div class="mem-card__header">
+            <span class="mem-card__rec">Recommended where suitable</span>
             <span class="mem-card__route-num">Route 03</span>
             <h3 class="mem-card__name">DBX Complete<br />Experience™</h3>
             <p class="mem-card__type">XP Centre + Soccer3 — Full System</p>
-            <p class="mem-card__price">£120<span class="mem-card__price-period">/month</span></p>
-            <p class="mem-card__billing">Flexible Monthly</p>
           </div>
+
           <div class="mem-card__body">
             <ul class="mem-card__list">
               <li>1× XP Centre session per week</li>
@@ -189,12 +194,12 @@
               <li>Full four-domain development programme</li>
               <li>Live competition via Soccer3</li>
               <li>Structured term block access</li>
-              <li>Development review each term</li>
+              <li>Term-based training and reflection</li>
               <li>XP Passport development record</li>
             </ul>
           </div>
           <div class="mem-card__foot">
-            <a href="https://buy.stripe.com/cNi00kbPR4094fm4hs1sQ1R" target="_blank" rel="noopener" class="btn btn--bronze btn--lg mem-card__cta">Join Now — £120/month</a>
+            <a href="#enquire" data-route="complete_experience" class="btn btn--bronze btn--lg mem-card__cta">Enquire about Complete</a>
           </div>
         </div>
 
@@ -204,8 +209,6 @@
             <span class="mem-card__route-num">Route 02</span>
             <h3 class="mem-card__name">DBX Soccer3<br />Experience™</h3>
             <p class="mem-card__type">Soccer3 — Live Competition</p>
-            <p class="mem-card__price">£75<span class="mem-card__price-period">/month</span></p>
-            <p class="mem-card__billing">Flexible Monthly</p>
           </div>
           <div class="mem-card__body">
             <ul class="mem-card__list">
@@ -217,7 +220,7 @@
             </ul>
           </div>
           <div class="mem-card__foot">
-            <a href="https://buy.stripe.com/6oU3cw9HJaoxaDKbJU1sQ1O" target="_blank" rel="noopener" class="btn btn--ghost btn--lg mem-card__cta">Join Now — £75/month</a>
+            <a href="#enquire" data-route="soccer3_experience" class="btn btn--ghost btn--lg mem-card__cta">Enquire about Soccer3</a>
           </div>
         </div>
 
@@ -271,7 +274,7 @@
             <span class="faq-item__icon"></span>
           </summary>
           <div class="faq-item__a">
-            <p>Sessions take place at <strong>Wandle Recreation Centre</strong>, Wandsworth, London. Full address and directions are confirmed in your taster invitation.</p>
+            <p>Sessions take place at <strong>Wandle Recreation Centre</strong>, Wandsworth, SW18 4DN. Full playing address and directions are confirmed in your taster invitation.</p>
           </div>
         </details>
 
@@ -281,8 +284,8 @@
             <span class="faq-item__icon"></span>
           </summary>
           <div class="faq-item__a">
-            <p><strong>XP Centre</strong> — Weekly structured development sessions. Day and time confirmed with your enquiry.</p>
-            <p><strong>Soccer3</strong> — Wednesday sessions. Specific timings to be confirmed by DBX shortly.</p>
+            <p><strong>XP Centre</strong> — Sessions run on Fridays and Mondays. The Friday group restarts <strong>Friday 8 January</strong>; the Monday group restarts <strong>Monday 11 January</strong>. There is no Monday 4 January session. Specific times and age groups are confirmed with your enquiry.</p>
+            <p><strong>Soccer3</strong> — Wednesday sessions. Restarts <strong>Wednesday 6 January</strong>. Specific timings confirmed by DBX.</p>
             <p>Age groups and session availability are confirmed as part of the DBX recommendation following your enquiry.</p>
           </div>
         </details>
@@ -313,7 +316,7 @@
             <span class="faq-item__icon"></span>
           </summary>
           <div class="faq-item__a">
-            <p>No. Select <strong>Returning family</strong> in the enquiry form below. DBX will pick up from the right point — a new taster is not required.</p>
+            <p>No. Select <strong>Returning family</strong> in the enquiry form below. DBX will verify your details, consent and availability before recommending the next step. Returning families do not automatically receive another taster.</p>
           </div>
         </details>
 
@@ -324,6 +327,46 @@
           </summary>
           <div class="faq-item__a">
             <p>Your enquiry is logged to the DBX Experience Enquiry Register and followed up directly by DBX. Programme interest and referral source are recorded to ensure the right recommendation reaches your family. Submitting an enquiry does not confirm a place or booking.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            How much does membership cost?
+            <span class="faq-item__icon"></span>
+          </summary>
+          <div class="faq-item__a">
+            <p>Memberships from <strong>£70 per month</strong>. DBX will work with your family to identify the most appropriate membership route for your player. Full membership details and applicable fees are discussed following your complimentary taster session. No payment is requested before a formal membership invitation.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            What does Flexible Monthly mean?
+            <span class="faq-item__icon"></span>
+          </summary>
+          <div class="faq-item__a">
+            <p>DBX memberships are monthly with no fixed minimum term. Full billing terms, payment dates and notice periods are confirmed at the membership invitation stage — after your player's complimentary taster and DBX's recommendation.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            What happens during school holidays?
+            <span class="faq-item__icon"></span>
+          </summary>
+          <div class="faq-item__a">
+            <p>DBX sessions follow the school term calendar. Holiday and term-break arrangements are confirmed with your family at the membership stage. Specific term dates and any scheduled breaks are communicated in advance.</p>
+          </div>
+        </details>
+
+        <details class="faq-item">
+          <summary class="faq-item__q">
+            What is the cancellation policy?
+            <span class="faq-item__icon"></span>
+          </summary>
+          <div class="faq-item__a">
+            <p>Full cancellation terms are confirmed at the membership invitation stage before any payment is taken. DBX will provide clear written terms covering notice periods and any applicable conditions ahead of your first payment.</p>
           </div>
         </details>
 
@@ -344,145 +387,160 @@
           Submit your details below. DBX will review your enquiry and respond with the recommended next step for your player. Submitting this enquiry does not confirm attendance or membership.
         </p>
 
-        <form class="mem-form" action="#" method="POST">
+        <!-- Approved privacy notice -->
+        <p id="enquiry-availability" hidden>Online enquiries are currently unavailable. See <a href="#contact">contact details</a>.</p>
+        <form class="mem-form" action="/api/enquiry" method="POST" data-ready="true">
+          <noscript><p>Enable JavaScript to send this enquiry, or use the contact details below.</p></noscript>
+          <fieldset id="enquiry-fields" disabled>
+            <legend class="sr-only">DBX Experience enquiry</legend>
 
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">Are You a New or Returning Family?</h4>
-            <div class="mem-form__route-group">
-              <label class="mem-form__route-option">
-                <input type="radio" name="family_type" value="new" checked />
-                <span class="mem-form__route-label">
-                  <span class="mem-form__route-name">New family</span>
-                  <span class="mem-form__route-sub">My player has not previously attended DBX London</span>
-                </span>
+            <div class="mem-form__section">
+              <h4 class="mem-form__section-title">Are You a New or Returning Family?</h4>
+              <div class="mem-form__route-group">
+                <label class="mem-form__route-option">
+                  <input type="radio" name="family_type" value="new" required />
+                  <span class="mem-form__route-label">
+                    <span class="mem-form__route-name">New family</span>
+                    <span class="mem-form__route-sub">My player has not previously attended DBX London</span>
+                  </span>
+                </label>
+                <label class="mem-form__route-option">
+                  <input type="radio" name="family_type" value="returning" />
+                  <span class="mem-form__route-label">
+                    <span class="mem-form__route-name">Returning family</span>
+                    <span class="mem-form__route-sub">My player has attended DBX before — please pick up from where we left off</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="mem-form__section">
+              <h4 class="mem-form__section-title">Player Details</h4>
+              <div class="mem-form__row">
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="player-name">Player First Name</label>
+                  <input class="mem-form__input" type="text" id="player-name" name="player_name" maxlength="80" placeholder="First name" required />
+                </div>
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="player-age">Player Age</label>
+                  <input class="mem-form__input" type="number" min="1" max="99" id="player-age" name="player_age" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="mem-form__section">
+              <h4 class="mem-form__section-title">Parent / Guardian Details</h4>
+              <div class="mem-form__row">
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="parent-name">Full Name</label>
+                  <input class="mem-form__input" type="text" id="parent-name" name="parent_name" maxlength="100" autocomplete="name" placeholder="First and last name" required />
+                </div>
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="parent-email">Email Address</label>
+                  <input class="mem-form__input" type="email" id="parent-email" name="parent_email" maxlength="254" autocomplete="email" placeholder="your@email.com" required />
+                </div>
+              </div>
+              <div class="mem-form__row">
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="parent-phone">Phone Number</label>
+                  <input class="mem-form__input" type="tel" id="parent-phone" name="parent_phone" maxlength="32" autocomplete="tel" placeholder="+44 7000 000000" />
+                </div>
+                <div class="mem-form__field"></div>
+              </div>
+            </div>
+
+            <div class="mem-form__section">
+              <h4 class="mem-form__section-title">Intended Route</h4>
+              <div class="mem-form__route-group">
+                <label class="mem-form__route-option">
+                  <input type="radio" name="intended_route" value="xp_experience" />
+                  <span class="mem-form__route-label">
+                    <span class="mem-form__route-name">DBX XP Experience™</span>
+                    <span class="mem-form__route-sub">1× XP Centre per week</span>
+                  </span>
+                </label>
+                <label class="mem-form__route-option">
+                  <input type="radio" name="intended_route" value="soccer3_experience" />
+                  <span class="mem-form__route-label">
+                    <span class="mem-form__route-name">DBX Soccer3 Experience™</span>
+                    <span class="mem-form__route-sub">Weekly Soccer3</span>
+                  </span>
+                </label>
+                <label class="mem-form__route-option">
+                  <input type="radio" name="intended_route" value="complete_experience" />
+                  <span class="mem-form__route-label">
+                    <span class="mem-form__route-name">DBX Complete Experience™</span>
+                    <span class="mem-form__route-sub">1× XP Centre + 1× Soccer3 per week — Recommended</span>
+                  </span>
+                </label>
+                <label class="mem-form__route-option">
+                  <input type="radio" name="intended_route" value="unsure" checked />
+                  <span class="mem-form__route-label">
+                    <span class="mem-form__route-name">Not sure — let DBX recommend</span>
+                    <span class="mem-form__route-sub">DBX will advise the most appropriate route following the taster</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <div class="mem-form__section">
+              <h4 class="mem-form__section-title">How Did You Hear About DBX?</h4>
+              <div class="mem-form__row">
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="source">Source / Referral</label>
+                  <select class="mem-form__input mem-form__select" id="source" name="source" required>
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="word_of_mouth">Word of mouth / Referral</option>
+                    <option value="social_media">Social media</option>
+                    <option value="google">Google / Search</option>
+                    <option value="school">School</option>
+                    <option value="club">Football club</option>
+                    <option value="organisation">Other organisation</option>
+                    <option value="event">DBX event or session</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="mem-form__field">
+                  <label class="mem-form__label" for="referral-name">Referral Name <span class="mem-form__label--opt">(if applicable)</span></label>
+                  <input class="mem-form__input" type="text" id="referral-name" name="referral_name" maxlength="100" placeholder="Name of person who referred you" />
+                </div>
+              </div>
+            </div>
+
+            <div class="mem-form__section" id="organisation-field" hidden>
+              <label class="mem-form__label" for="organisation">School, club or organisation name</label>
+              <input class="mem-form__input" type="text" id="organisation" name="organisation" maxlength="120" disabled />
+            </div>
+
+            <div class="mem-form__section">
+              <h4 class="mem-form__section-title">Marketing Consent <span class="mem-form__label--opt">(optional — separate from participation)</span></h4>
+              <label class="mem-form__consent">
+                <input type="checkbox" name="marketing_consent" value="yes" />
+                <span class="mem-form__consent-text">I am happy for DBX London to contact me with news, updates and information about programmes. I understand this is separate from the consent required for my player to participate, and I can withdraw it at any time.</span>
               </label>
-              <label class="mem-form__route-option">
-                <input type="radio" name="family_type" value="returning" />
-                <span class="mem-form__route-label">
-                  <span class="mem-form__route-name">Returning family</span>
-                  <span class="mem-form__route-sub">My player has attended DBX before — please pick up from where we left off</span>
-                </span>
-              </label>
             </div>
-          </div>
 
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">Player Details</h4>
-            <div class="mem-form__row">
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="player-name">Player Full Name</label>
-                <input class="mem-form__input" type="text" id="player-name" name="player_name" placeholder="First and last name" required />
-              </div>
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="player-dob">Date of Birth</label>
-                <input class="mem-form__input" type="date" id="player-dob" name="player_dob" required />
-              </div>
+            <div class="mem-form__footer">
+              <!-- Approved privacy notice -->
+              <p class="mem-form__disclaimer">
+                Submitting this enquiry does not confirm attendance, a taster booking, membership or any place within DBX London. DBX will log your enquiry and respond with the recommended next step. A completed DBX Player Registration &amp; Consent Form is required before your player attends any session — this is separate from the marketing consent above. The DBX Parent Guide is issued following your player's taster and DBX recommendation, not automatically upon enquiry.
+              </p>
+              <button type="submit" class="btn btn--bronze btn--lg mem-form__submit">Submit Enquiry</button>
             </div>
-          </div>
 
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">Parent / Guardian Details</h4>
-            <div class="mem-form__row">
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="parent-name">Full Name</label>
-                <input class="mem-form__input" type="text" id="parent-name" name="parent_name" placeholder="First and last name" required />
-              </div>
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="parent-email">Email Address</label>
-                <input class="mem-form__input" type="email" id="parent-email" name="parent_email" placeholder="your@email.com" required />
-              </div>
-            </div>
-            <div class="mem-form__row">
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="parent-phone">Phone Number</label>
-                <input class="mem-form__input" type="tel" id="parent-phone" name="parent_phone" placeholder="+44 7000 000000" />
-              </div>
-              <div class="mem-form__field"></div>
-            </div>
-          </div>
-
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">Intended Route</h4>
-            <div class="mem-form__route-group">
-              <label class="mem-form__route-option">
-                <input type="radio" name="intended_route" value="xp_experience" />
-                <span class="mem-form__route-label">
-                  <span class="mem-form__route-name">DBX XP Experience™</span>
-                  <span class="mem-form__route-sub">1× XP Centre per week</span>
-                </span>
-              </label>
-              <label class="mem-form__route-option">
-                <input type="radio" name="intended_route" value="soccer3_experience" />
-                <span class="mem-form__route-label">
-                  <span class="mem-form__route-name">DBX Soccer3 Experience™</span>
-                  <span class="mem-form__route-sub">Weekly Soccer3</span>
-                </span>
-              </label>
-              <label class="mem-form__route-option">
-                <input type="radio" name="intended_route" value="complete_experience" />
-                <span class="mem-form__route-label">
-                  <span class="mem-form__route-name">DBX Complete Experience™</span>
-                  <span class="mem-form__route-sub">1× XP Centre + 1× Soccer3 per week — Recommended</span>
-                </span>
-              </label>
-              <label class="mem-form__route-option">
-                <input type="radio" name="intended_route" value="unsure" checked />
-                <span class="mem-form__route-label">
-                  <span class="mem-form__route-name">Not sure — let DBX recommend</span>
-                  <span class="mem-form__route-sub">DBX will advise the most appropriate route following the taster</span>
-                </span>
-              </label>
-            </div>
-          </div>
-
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">How Did You Hear About DBX?</h4>
-            <div class="mem-form__row">
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="source">Source / Referral</label>
-                <select class="mem-form__input mem-form__select" id="source" name="source">
-                  <option value="" disabled selected>Select an option</option>
-                  <option value="word_of_mouth">Word of mouth / Referral</option>
-                  <option value="social_media">Social media</option>
-                  <option value="google">Google / Search</option>
-                  <option value="school">School</option>
-                  <option value="club">Football club</option>
-                  <option value="event">DBX event or session</option>
-                  <option value="other">Other</option>
-                </select>
-              </div>
-              <div class="mem-form__field">
-                <label class="mem-form__label" for="referral-name">Referral Name <span class="mem-form__label--opt">(if applicable)</span></label>
-                <input class="mem-form__input" type="text" id="referral-name" name="referral_name" placeholder="Name of person who referred you" />
-              </div>
-            </div>
-          </div>
-
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">Additional Context</h4>
-            <div class="mem-form__field">
-              <label class="mem-form__label" for="context">Tell DBX anything relevant about your player <span class="mem-form__label--opt">(optional)</span></label>
-              <textarea class="mem-form__input mem-form__textarea" id="context" name="context" placeholder="Current club, position, age group, any relevant background..."></textarea>
-            </div>
-          </div>
-
-          <div class="mem-form__section">
-            <h4 class="mem-form__section-title">Marketing Consent <span class="mem-form__label--opt">(optional — separate from participation)</span></h4>
-            <label class="mem-form__consent">
-              <input type="checkbox" name="marketing_consent" value="yes" />
-              <span class="mem-form__consent-text">I am happy for DBX London to contact me with news, updates and information about programmes. I understand this is separate from the consent required for my player to participate, and I can withdraw it at any time.</span>
-            </label>
-          </div>
-
-          <div class="mem-form__footer">
-            <p class="mem-form__disclaimer">
-              Submitting this enquiry does not confirm attendance, a taster booking, membership or any place within DBX London. DBX will log your enquiry and respond with the recommended next step. A completed DBX Player Registration &amp; Consent Form is required before your player attends any session — this is separate from the marketing consent above. The DBX Parent Guide is issued following your player's taster and DBX recommendation, not automatically upon enquiry.
-            </p>
-            <button type="submit" class="btn btn--bronze btn--lg mem-form__submit">Submit Enquiry</button>
-          </div>
-
+          </fieldset>
+          <p id="enquiry-status" role="status" tabindex="-1"></p>
         </form>
       </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="heading">Contact DBX London</h2>
+      <p>Correspondence address: Do Better Excel Ltd trading as DBX London, 963 Fulham Road, London SW6 5JJ.</p>
+      <!-- Approved contact -->
+      <p>Follow DBX on Instagram: <strong>@DBXLondonHQ</strong></p>
     </div>
   </section>
 
@@ -509,12 +567,13 @@
           <h5>Members</h5>
           <ul>
             <li><a href="membership.html">Membership</a></li>
-            <li><a href="#">The Pathway</a></li>
-            <li><a href="#">The Panther</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="../index.html#pathway">The Pathway</a></li>
+            <li><a href="../index.html#panther">The Panther</a></li>
+            <li><a href="../pages/membership.html#contact">Contact</a></li>
           </ul>
         </div>
       </div>
+      <!-- Approved policy links -->
       <div class="footer__bottom">
         <span>© 2026 Do Better Excel Ltd. trading as DBX London. All rights reserved.</span>
         <span>Company No. 10909612 · Registered in England &amp; Wales · 963 Fulham Road, London, SW6 5JJ</span>
@@ -523,5 +582,6 @@
   </footer>
 
   <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/enquiry.js"></script>
 </body>
 </html>

@@ -1,47 +1,73 @@
-/* ============================================================
-   DBX London — main.js
-   Global scripts loaded on every page.
-   ============================================================ */
+const nav = document.querySelector('.nav');
+const burger = nav.querySelector('.nav__burger');
+const desktop = nav.querySelector('.nav__dropdown');
+const desktopButton = desktop.querySelector('button');
+const mobileButton = nav.querySelector('.nav__mobile-dropdown-btn');
 
-/* ─── MOBILE NAV TOGGLE ───────────────────────────────────── */
+let hoverOpened = false;
+function setDesktop(open) {
+  hoverOpened = false;
+  desktopButton.setAttribute('aria-expanded', String(open));
+  desktop.classList.toggle('is-open', open);
+}
 
-document.addEventListener('DOMContentLoaded', () => {
-  const nav    = document.querySelector('.nav');
-  const burger = document.querySelector('.nav__burger');
+function setMobileProgrammes(open) {
+  mobileButton.setAttribute('aria-expanded', String(open));
+  mobileButton.classList.toggle('is-open', open);
+  mobileButton.nextElementSibling.classList.toggle('is-open', open);
+}
 
-  if (!burger || !nav) return;
+function setMobile(open) {
+  burger.setAttribute('aria-expanded', String(open));
+  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  burger.classList.toggle('is-open', open);
+  nav.classList.toggle('nav--open', open);
+  if (!open) setMobileProgrammes(false);
+}
 
-  burger.addEventListener('click', () => {
-    const isOpen = nav.classList.toggle('nav--open');
-    burger.classList.toggle('is-open', isOpen);
-    burger.setAttribute('aria-expanded', isOpen);
-  });
-
-  document.querySelectorAll('.nav__mobile-links a, .nav__mobile-sub a').forEach(link => {
-    link.addEventListener('click', () => {
-      nav.classList.remove('nav--open');
-      burger.classList.remove('is-open');
-      burger.setAttribute('aria-expanded', 'false');
-    });
-  });
-
-  /* ─── MOBILE NAV DROPDOWN TOGGLE ───────────────────────── */
-  document.querySelectorAll('.nav__mobile-dropdown-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const sub    = btn.nextElementSibling;
-      const isOpen = btn.classList.toggle('is-open');
-      sub.classList.toggle('is-open', isOpen);
-    });
-  });
-
-  /* ─── FAQ ACCORDION ─────────────────────────────────────── */
-  document.querySelectorAll('.faq-item__q').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const answer   = btn.nextElementSibling;
-      const isOpen   = btn.getAttribute('aria-expanded') === 'true';
-
-      btn.setAttribute('aria-expanded', !isOpen);
-      answer.classList.toggle('is-open', !isOpen);
-    });
-  });
+burger.addEventListener('click', () => setMobile(!nav.classList.contains('nav--open')));
+mobileButton.addEventListener('click', () => setMobileProgrammes(!mobileButton.classList.contains('is-open')));
+desktopButton.addEventListener('click', event => {
+  setDesktop(!desktop.classList.contains('is-open') || (event.detail > 0 && hoverOpened));
 });
+desktop.addEventListener('pointerenter', event => {
+  if (event.pointerType === 'mouse' && !desktop.classList.contains('is-open')) {
+    setDesktop(true);
+    hoverOpened = true;
+  }
+});
+desktop.addEventListener('pointerleave', () => {
+  if (!desktop.contains(document.activeElement)) setDesktop(false);
+});
+desktop.addEventListener('focusout', event => {
+  if (!desktop.contains(event.relatedTarget)) setDesktop(false);
+});
+document.addEventListener('click', event => {
+  if (!desktop.contains(event.target)) setDesktop(false);
+  if (!nav.contains(event.target) || event.target.closest('.nav__mobile a')) setMobile(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  if (nav.classList.contains('nav--open')) {
+    setMobile(false);
+    burger.focus();
+  } else if (desktop.classList.contains('is-open')) {
+    setDesktop(false);
+    desktopButton.focus();
+  }
+});
+matchMedia('(max-width: 1024px)').addEventListener('change', () => {
+  setMobile(false);
+  setDesktop(false);
+});
+
+// Carry only the campaign code through the enquiry journey.
+const campaign = new URLSearchParams(location.search).get('utm_campaign');
+if (campaign && /^[a-z0-9_-]{1,80}$/i.test(campaign)) {
+  document.querySelectorAll('a[href]').forEach(link => {
+    const url = new URL(link.href);
+    if (url.origin !== location.origin || !/\.html$|\/$/.test(url.pathname)) return;
+    url.searchParams.set('utm_campaign', campaign);
+    link.href = url.href;
+  });
+}

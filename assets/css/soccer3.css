@@ -4,28 +4,19 @@
 
 /* ─── PAGE HERO ───────────────────────────────────────────── */
 
-.page-hero {
-  padding: 80px 0;
-  position: relative;
-  border-bottom: 1px solid var(--border);
-  overflow: hidden;
+.soccer3-hero {
+  --banner-shade: linear-gradient(to right, rgba(7,9,18,0.96) 0%, rgba(7,9,18,0.9) 40%, rgba(7,9,18,0.65) 62%, rgba(7,9,18,0.05) 100%);
+  padding-block: clamp(3.5rem, 6vw, 6rem);
+  background-color: var(--bg);
+  background-image: var(--banner-shade), url('../images/soccer3-football.webp?v=b4a7120a');
+  background-size: cover;
+  background-position: center, 60% center;
+  background-repeat: no-repeat;
 }
-
-.page-hero__bg {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: radial-gradient(ellipse 60% 50% at 80% 50%, rgba(251,212,104,0.05) 0%, transparent 70%);
-}
-
-.page-hero__inner {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5rem;
-  align-items: center;
-}
+.soccer3-hero__content { max-width: min(36rem, 54%); }
+.soccer3-hero .page-hero__title span,
+.soccer3-hero .page-hero__intro { color: var(--silver-lt); }
+.s3-format > .container > .s3-card { margin: 2rem 0; }
 
 .page-hero__tag {
   font-size: 0.65rem;
@@ -860,7 +851,7 @@
 .s3-legacy__disclaimer {
   font-size: 0.72rem;
   line-height: 1.65;
-  color: rgba(255,255,255,0.3);
+  color: var(--text-sub);
   letter-spacing: 0.01em;
   margin: 0;
 }
@@ -919,6 +910,12 @@
 }
 
 @media (max-width: 640px) {
+  .soccer3-hero {
+    --banner-shade: linear-gradient(180deg, rgba(7, 9, 15, 0.08), rgba(7, 9, 15, 0.56) 22%, rgba(7, 9, 15, 0.67) 56%, rgba(7, 9, 15, 0.78));
+    padding-block: 6.5rem 2.5rem;
+    background-position: center, 71% center;
+  }
+  .soccer3-hero__content { max-width: none; }
   .s3-reveals__grid   { grid-template-columns: 1fr; }
   .s3-session__phases { grid-template-columns: 1fr; }
   .s3-phase::after    { display: none !important; }
@@ -936,8 +933,11 @@
   .page-hero__title { font-size: 2.6rem; }
   .page-hero__code { font-size: 1.1rem; }
   .page-hero__actions { flex-direction: column; align-items: flex-start; }
+  .page-hero__inner { grid-template-columns: minmax(0, 1fr); }
+  .s3-card__format { flex-direction: column; gap: 0.75rem; }
+  .s3-card__format-divider { width: 60%; height: 1px; }
   .s3-card__format-val { font-size: 1.1rem; }
-  .s3-card__format-label { font-size: 0.52rem; }
+  .s3-card__format-label { font-size: 0.7rem; }
   .s3-format, .s3-reveals, .s3-session, .s3-connect, .s3-membership, .closing { padding: 3.5rem 0; }
   .s3-legacy { padding: 3.5rem 0; }
   .s3-legacy__visual { max-width: 340px; }

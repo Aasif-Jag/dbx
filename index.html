@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DBX London — Football Development System</title>
+  <title>DBX London | Football Development Institution</title>
+  <meta name="description" content="Football development in London through structured training, independent competition and long-term player development." />
+  <link rel="canonical" href="https://dbxlondon.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DBX London | Football Development Institution" />
+  <meta property="og:description" content="Football development in London through structured training, independent competition and long-term player development." />
+  <meta property="og:url" content="https://dbxlondon.com/" />
+  <!-- Approved brand icons -->
   <link rel="stylesheet" href="assets/css/main.css" />
   <link rel="stylesheet" href="assets/css/soccer3.css" />
 </head>
@@ -16,10 +23,10 @@
         <img src="assets/images/logo.png" alt="DBX London" />
       </a>
       <ul class="nav__links">
-        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html" class="active">DBX London</a></li>
         <li class="nav__dropdown">
-          <button class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__dropdown-menu">
+          <button aria-controls="programme-menu" aria-expanded="false" class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="programme-menu" class="nav__dropdown-menu">
             <li><a href="pages/xp-centre.html">XP Centre</a></li>
             <li><a href="pages/root-dna.html">Root DNA</a></li>
             <li><a href="pages/mental-speed.html">Mental Speed</a></li>
@@ -31,16 +38,16 @@
       <div class="nav__cta">
         <a href="pages/membership.html#enquire" class="btn btn--bronze btn--sm">Begin Your DBX Experience™</a>
       </div>
-      <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+      <button type="button" aria-controls="mobile-menu" class="nav__burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
-    <div class="nav__mobile">
+    <div class="nav__mobile" id="mobile-menu">
       <ul class="nav__mobile-links">
-        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html" class="active">DBX London</a></li>
         <li class="nav__mobile-dropdown">
-          <button class="nav__mobile-dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__mobile-sub">
+          <button aria-controls="mobile-programmes" aria-expanded="false" class="nav__mobile-dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="mobile-programmes" class="nav__mobile-sub">
             <li><a href="pages/xp-centre.html">XP Centre</a></li>
             <li><a href="pages/root-dna.html">Root DNA</a></li>
             <li><a href="pages/mental-speed.html">Mental Speed</a></li>
@@ -89,7 +96,7 @@
             <span class="stat__label">Core Pillars</span>
           </div>
           <div class="stat">
-            <span class="stat__num">5</span>
+            <span class="stat__num">4</span>
             <span class="stat__label">Development Functions</span>
           </div>
           <div class="stat">
@@ -132,7 +139,7 @@
           <span class="label">The Development Ecosystem</span>
           <h2 class="heading">Four Functions. One System.</h2>
         </div>
-        <p class="body-text">DBX London operates five connected development functions. Each plays a distinct role — none is a compulsory next step. Players engage with the functions relevant to their development. Different starting points. Shared standards. Individual progression.</p>
+        <p class="body-text">DBX London operates four connected development functions. Each plays a distinct role — none is a compulsory next step. Players engage with the functions relevant to their development. Different starting points. Shared standards. Individual progression.</p>
       </div>
 
       <div class="stages">
@@ -140,21 +147,21 @@
         <div class="stage">
           <div class="stage__bar"></div>
           <p class="stage__num">DEVELOP</p>
-          <h4 class="stage__name">XP Centre™</h4>
+          <h4 class="stage__name">DBX XP Centre™</h4>
           <p class="stage__desc">Structured player development. Term-based environments where technical, tactical, behavioural and mental qualities are built against clear, measurable standards.</p>
         </div>
 
         <div class="stage">
           <div class="stage__bar"></div>
           <p class="stage__num">APPLY</p>
-          <h4 class="stage__name">Soccer3™</h4>
+          <h4 class="stage__name">DBX Soccer3™</h4>
           <p class="stage__desc">Independent competitive learning. Players make real decisions under pressure — no in-game tactical coaching. The game reveals what development has built.</p>
         </div>
 
         <div class="stage">
           <div class="stage__bar"></div>
           <p class="stage__num">TRACK</p>
-          <h4 class="stage__name">XP Passport™</h4>
+          <h4 class="stage__name">DBX XP Passport™</h4>
           <p class="stage__desc">Development evidence and progression records. Supporting relevant environments across a player's DBX journey — not a final stage, but a thread throughout.</p>
         </div>
 
@@ -191,7 +198,7 @@
       <div class="s3-home__strip">
         <div class="s3-home__stat">
           <span class="s3-home__stat-val">3v3</span>
-          <span class="s3-home__stat-label">Format — No Goalkeepers</span>
+          <span class="s3-home__stat-label">Format — No Designated Goalkeepers</span>
         </div>
         <div class="s3-home__stat-div"></div>
         <div class="s3-home__stat">
@@ -223,7 +230,7 @@
           <div class="s3-phase__bar"></div>
           <p class="s3-phase__num">Phase 02</p>
           <h4 class="s3-phase__name">Compete</h4>
-          <p class="s3-phase__desc">Structured 3v3 games in rotation — no goalkeepers, rotating team combinations, divisional competition. No tactical instructions from coaches during active play.</p>
+          <p class="s3-phase__desc">Structured 3v3 games in rotation — no designated goalkeepers, rotating team combinations, divisional competition. No tactical instructions from coaches during active play.</p>
         </div>
 
         <div class="s3-phase">
@@ -246,7 +253,7 @@
   </section>
 
   <!-- THE PANTHER -->
-  <section class="panther">
+  <section class="panther" id="panther">
     <div class="container">
       <div class="panther__inner">
 
@@ -262,12 +269,7 @@
           <a href="pages/membership.html#enquire" class="btn btn--bronze btn--lg">Are You Ready?</a>
         </div>
 
-        <div class="panther__visual">
-          <div class="ring ring--1"></div>
-          <div class="ring ring--2"></div>
-          <div class="ring ring--3"></div>
-          <img class="panther__img" src="assets/images/photo-1.png" alt="DBX The Panther" />
-        </div>
+        <img class="soccer3-photo" src="assets/images/soccer3-football.webp" width="2048" height="648" loading="lazy" alt="Children playing football in coloured bibs on an outdoor pitch" />
 
       </div>
     </div>
@@ -317,12 +319,13 @@
           <h5>Members</h5>
           <ul>
             <li><a href="pages/membership.html">Membership</a></li>
-            <li><a href="#">The Pathway</a></li>
-            <li><a href="#">The Panther</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="index.html#pathway">The Pathway</a></li>
+            <li><a href="index.html#panther">The Panther</a></li>
+            <li><a href="pages/membership.html#contact">Contact</a></li>
           </ul>
         </div>
       </div>
+      <!-- Approved policy links -->
       <div class="footer__bottom">
         <span>© 2026 Do Better Excel Ltd. trading as DBX London. All rights reserved.</span>
         <span>Company No. 10909612 · Registered in England &amp; Wales · 963 Fulham Road, London, SW6 5JJ</span>

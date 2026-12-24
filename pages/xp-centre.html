@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>XP Centre — DBX London</title>
+  <title>XP Centre | DBX London</title>
+  <meta name="description" content="Discover structured weekly football training across four development domains at DBX XP Centre." />
+  <link rel="canonical" href="https://dbxlondon.com/pages/xp-centre.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="XP Centre | DBX London" />
+  <meta property="og:description" content="Discover structured weekly football training across four development domains at DBX XP Centre." />
+  <meta property="og:url" content="https://dbxlondon.com/pages/xp-centre.html" />
+  <!-- Approved brand icons -->
   <!-- Global design system -->
   <link rel="stylesheet" href="../assets/css/main.css" />
   <!-- Page-specific styles -->
@@ -18,10 +25,10 @@
         <img src="../assets/images/logo.png" alt="DBX London" />
       </a>
       <ul class="nav__links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__dropdown has-active">
-          <button class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__dropdown-menu">
+          <button aria-controls="programme-menu" aria-expanded="false" class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="programme-menu" class="nav__dropdown-menu">
             <li><a href="xp-centre.html" class="active">XP Centre</a></li>
             <li><a href="root-dna.html">Root DNA</a></li>
             <li><a href="mental-speed.html">Mental Speed</a></li>
@@ -33,16 +40,16 @@
       <div class="nav__cta">
         <a href="membership.html#enquire" class="btn btn--bronze btn--sm">Begin Your DBX Experience™</a>
       </div>
-      <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+      <button type="button" aria-controls="mobile-menu" class="nav__burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
-    <div class="nav__mobile">
+    <div class="nav__mobile" id="mobile-menu">
       <ul class="nav__mobile-links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__mobile-dropdown">
-          <button class="nav__mobile-dropdown-btn has-active" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__mobile-sub">
+          <button aria-controls="mobile-programmes" aria-expanded="false" class="nav__mobile-dropdown-btn has-active" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="mobile-programmes" class="nav__mobile-sub">
             <li><a href="xp-centre.html" class="active">XP Centre</a></li>
             <li><a href="root-dna.html">Root DNA</a></li>
             <li><a href="mental-speed.html">Mental Speed</a></li>
@@ -70,7 +77,7 @@
           </h1>
           <p class="page-hero__code">"Not coached. Developed."</p>
           <p class="page-hero__intro">
-            XP Centre is the structured training environment at the heart of DBX London. Players don't just attend sessions — they enter a system that builds, assesses, and progresses them against clear, measurable standards.
+            XP Centre is the structured training environment at the heart of DBX London. Players develop technical, tactical, behavioural and mental skills through structured term blocks.
           </p>
           <div class="page-hero__actions">
             <a href="#method" class="btn btn--bronze btn--lg">The Method</a>
@@ -127,27 +134,15 @@
               <div class="xp-card__domains">
                 <div>
                   <span class="xp-card__domain-label">Technical</span>
-                  <div class="xp-card__bar-track">
-                    <div class="xp-card__bar-fill" style="width:68%"></div>
-                  </div>
                 </div>
                 <div>
                   <span class="xp-card__domain-label">Tactical</span>
-                  <div class="xp-card__bar-track">
-                    <div class="xp-card__bar-fill" style="width:54%"></div>
-                  </div>
                 </div>
                 <div>
                   <span class="xp-card__domain-label">Behavioural</span>
-                  <div class="xp-card__bar-track">
-                    <div class="xp-card__bar-fill" style="width:80%"></div>
-                  </div>
                 </div>
                 <div>
                   <span class="xp-card__domain-label">Mental</span>
-                  <div class="xp-card__bar-track">
-                    <div class="xp-card__bar-fill" style="width:42%"></div>
-                  </div>
                 </div>
               </div>
 
@@ -265,7 +260,7 @@
           <div class="term-phase__bar"></div>
           <p class="term-phase__num">Phase 01</p>
           <h4 class="term-phase__name">Assess</h4>
-          <p class="term-phase__desc">Each term begins with a structured review of where each player is in their development. Relevant observations inform the focus areas and shape the work that follows.</p>
+          <p class="term-phase__desc">At the start of a term, coaches consider what players need to work on. Relevant observations inform the focus areas and shape the work that follows.</p>
         </div>
 
         <div class="term-phase">
@@ -325,7 +320,7 @@
             <li>1× XP Centre session per week</li>
             <li>Full four-domain development programme</li>
             <li>Structured term block access</li>
-            <li>Development review each term</li>
+            <li>Term-based training and reflection</li>
             <li>XP Passport development record</li>
           </ul>
           <a href="membership.html#enquire" class="btn btn--ghost btn--lg" style="width:100%; justify-content:center;">Begin Your DBX Experience™</a>
@@ -334,7 +329,7 @@
 
         <!-- Complete Experience — recommended -->
         <div class="membership-card membership-card--recommended">
-          <span class="membership-card__rec">Recommended</span>
+          <span class="membership-card__rec">Recommended where suitable</span>
           <p class="membership-card__type">Membership Route 03</p>
           <h3 class="membership-card__name">DBX Complete<br />Experience™</h3>
           <div class="membership-card__divider"></div>
@@ -344,7 +339,7 @@
             <li>Full four-domain development programme</li>
             <li>Live competition via Soccer3</li>
             <li>Structured term block access</li>
-            <li>Development review each term</li>
+            <li>Term-based training and reflection</li>
             <li>XP Passport development record</li>
           </ul>
           <a href="membership.html#enquire" class="btn btn--bronze btn--lg" style="width:100%; justify-content:center;">Begin Your DBX Experience™</a>
@@ -400,12 +395,13 @@
           <h5>Members</h5>
           <ul>
             <li><a href="membership.html">Membership</a></li>
-            <li><a href="#">The Pathway</a></li>
-            <li><a href="#">The Panther</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="../index.html#pathway">The Pathway</a></li>
+            <li><a href="../index.html#panther">The Panther</a></li>
+            <li><a href="../pages/membership.html#contact">Contact</a></li>
           </ul>
         </div>
       </div>
+      <!-- Approved policy links -->
       <div class="footer__bottom">
         <span>© 2026 Do Better Excel Ltd. trading as DBX London. All rights reserved.</span>
         <span>Company No. 10909612 · Registered in England &amp; Wales · 963 Fulham Road, London, SW6 5JJ</span>

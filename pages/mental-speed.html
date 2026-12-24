@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mental Speed — DBX London</title>
+  <title>Mental Speed | DBX London</title>
+  <meta name="description" content="Explore how players perceive, interpret, decide and act under pressure." />
+  <link rel="canonical" href="https://dbxlondon.com/pages/mental-speed.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mental Speed | DBX London" />
+  <meta property="og:description" content="Explore how players perceive, interpret, decide and act under pressure." />
+  <meta property="og:url" content="https://dbxlondon.com/pages/mental-speed.html" />
+  <!-- Approved brand icons -->
   <link rel="stylesheet" href="../assets/css/main.css" />
   <link rel="stylesheet" href="../assets/css/mental-speed.css" />
 </head>
@@ -16,10 +23,10 @@
         <img src="../assets/images/logo.png" alt="DBX London" />
       </a>
       <ul class="nav__links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__dropdown has-active">
-          <button class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__dropdown-menu">
+          <button aria-controls="programme-menu" aria-expanded="false" class="nav__dropdown-btn" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="programme-menu" class="nav__dropdown-menu">
             <li><a href="xp-centre.html">XP Centre</a></li>
             <li><a href="root-dna.html">Root DNA</a></li>
             <li><a href="mental-speed.html" class="active">Mental Speed</a></li>
@@ -31,16 +38,16 @@
       <div class="nav__cta">
         <a href="membership.html#enquire" class="btn btn--bronze btn--sm">Begin Your DBX Experience™</a>
       </div>
-      <button class="nav__burger" aria-label="Open menu" aria-expanded="false">
+      <button type="button" aria-controls="mobile-menu" class="nav__burger" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
-    <div class="nav__mobile">
+    <div class="nav__mobile" id="mobile-menu">
       <ul class="nav__mobile-links">
-        <li><a href="../index.html">Home</a></li>
+        <li><a href="../index.html">DBX London</a></li>
         <li class="nav__mobile-dropdown">
-          <button class="nav__mobile-dropdown-btn has-active" type="button">XP Centre <span class="nav__caret">▾</span></button>
-          <ul class="nav__mobile-sub">
+          <button aria-controls="mobile-programmes" aria-expanded="false" class="nav__mobile-dropdown-btn has-active" type="button">XP Centre <span class="nav__caret">▾</span></button>
+          <ul id="mobile-programmes" class="nav__mobile-sub">
             <li><a href="xp-centre.html">XP Centre</a></li>
             <li><a href="root-dna.html">Root DNA</a></li>
             <li><a href="mental-speed.html" class="active">Mental Speed</a></li>
@@ -127,7 +134,7 @@
         <div>
           <h2 class="intro-strip__heading">The invisible game.</h2>
           <p class="intro-strip__body">
-            Before a player moves, they must perceive. Before they act, they must decide. Every physical outcome on the pitch is preceded by a cognitive event — and Mental Speed measures the speed and quality of those events.
+            Before a player moves, they must perceive. Before they act, they must decide. A coach might ask what the player saw, which options they considered and what changed as they moved.
           </p>
         </div>
         <div class="intro-strip__divider"></div>
@@ -212,7 +219,7 @@
     <div class="container">
       <div class="ms-method__head">
         <div>
-          <span class="label">The Measurement System</span>
+          <span class="label">Observation and Reflection</span>
           <h2 class="heading">Development Approaches</h2>
         </div>
         <p class="body-text">Mental Speed development is informed by multiple structured approaches applied across environments — no single moment produces the full picture.</p>
@@ -232,7 +239,7 @@
           </div>
           <p class="ms-method-card__num">Method 01</p>
           <h3 class="ms-method-card__name">Scenario Reaction</h3>
-          <p class="ms-method-card__body">Players are placed in structured game scenarios and observed for perception speed — how quickly they identify the relevant cue and begin the correct action.</p>
+          <p class="ms-method-card__body">In a game scenario, a player might notice a teammate moving into space or an opponent closing down a pass.</p>
         </div>
 
         <div class="ms-method-card">
@@ -245,7 +252,7 @@
           </div>
           <p class="ms-method-card__num">Method 02</p>
           <h3 class="ms-method-card__name">Decision Quality Review</h3>
-          <p class="ms-method-card__body">After competition and practice, specific decision moments are reviewed against a structured framework — measuring not just what was done, but why, and whether the information required was available.</p>
+          <p class="ms-method-card__body">A coach and player can revisit a decision together and discuss which options were available at the time.</p>
         </div>
 
         <div class="ms-method-card">
@@ -256,8 +263,8 @@
             </svg>
           </div>
           <p class="ms-method-card__num">Method 03</p>
-          <h3 class="ms-method-card__name">Pressure Response Tracking</h3>
-          <p class="ms-method-card__body">Decision-making behaviour in moments of elevated pressure — fatigue, losing positions, mistakes — is observed. Recovery speed and mental composure may be noted as part of the developmental picture.</p>
+          <h3 class="ms-method-card__name">Responding to Pressure</h3>
+          <p class="ms-method-card__body">Coaches may observe how a player responds to a mistake or a change in pressure.</p>
         </div>
 
         <div class="ms-method-card">
@@ -269,8 +276,8 @@
             </svg>
           </div>
           <p class="ms-method-card__num">Method 04</p>
-          <h3 class="ms-method-card__name">Longitudinal Comparison</h3>
-          <p class="ms-method-card__body">Mental Speed development is observed over time across DBX environments. Tracking progress allows DBX to understand whether cognitive development is building in the right direction.</p>
+          <h3 class="ms-method-card__name">Reflection Over Time</h3>
+          <p class="ms-method-card__body">Experiences across training and competition give players opportunities to reflect on how their decisions change over time.</p>
         </div>
 
       </div>
@@ -332,12 +339,13 @@
           <h5>Members</h5>
           <ul>
             <li><a href="membership.html">Membership</a></li>
-            <li><a href="#">The Pathway</a></li>
-            <li><a href="#">The Panther</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="../index.html#pathway">The Pathway</a></li>
+            <li><a href="../index.html#panther">The Panther</a></li>
+            <li><a href="../pages/membership.html#contact">Contact</a></li>
           </ul>
         </div>
       </div>
+      <!-- Approved policy links -->
       <div class="footer__bottom">
         <span>© 2026 Do Better Excel Ltd. trading as DBX London. All rights reserved.</span>
         <span>Company No. 10909612 · Registered in England &amp; Wales · 963 Fulham Road, London, SW6 5JJ</span>
