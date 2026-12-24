@@ -789,6 +789,23 @@ svg { display: block; }
   clip-path: none;
 }
 
+.ring {
+  position: absolute;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: ringPulse 4s ease infinite;
+  pointer-events: none;
+}
+.ring--1 { width: 90%;  height: 90%;  border: 1px solid rgba(201,149,42,0.12); animation-delay: 0s; }
+.ring--2 { width: 110%; height: 110%; border: 1px solid rgba(192,192,204,0.08); animation-delay: 0.8s; }
+.ring--3 { width: 130%; height: 130%; border: 1px solid rgba(201,149,42,0.06); animation-delay: 1.6s; }
+@keyframes ringPulse {
+  0%, 100% { opacity: 0.4; }
+  50%       { opacity: 1; }
+}
+
 /* ─── JOIN / CTA ──────────────────────────────────────────── */
 
 .join { padding: 8rem 0; }
